@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/Index",
+    "pages/MuseumDetailPage",
+    "pages/ExplorePage",
+    "pages/LoginPage",
+    "pages/ProfilePage",
+    "pages/SettingsPage",
+    "pages/AboutPage"
+  ]
+}

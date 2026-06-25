@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#F4F0E8"
+    },
+    {
+      "name": "primary",
+      "value": "#1B4F8A"
+    },
+    {
+      "name": "background",
+      "value": "#F4F0E8"
+    },
+    {
+      "name": "card",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1A1F36"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#5A6480"
+    },
+    {
+      "name": "celadon",
+      "value": "#7EB8A4"
+    },
+    {
+      "name": "accent",
+      "value": "#C5A572"
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+Folder PATH listing for volume Arxiv
+Volume serial number is 00000073 668E:DFA1
+D:.
+¦   .gitignore
+¦   build-profile.json5
+¦   code-linter.json5
+¦   hvigorfile.ts
+¦   local.properties
+¦   oh-package-lock.json5
+¦   oh-package-lock.zip
+¦   oh-package.json5
+¦   project_tree.txt
+¦   TASK.md
+¦   
++---.hvigor
+¦   +---cache
+¦   ¦       file-cache.json
+¦   ¦       last-build-info.json
+¦   ¦       meta.json
+¦   ¦       project-config.json
+¦   ¦       task-cache.json
+¦   ¦       
+¦   +---dependencyMap
+¦   ¦   ¦   dependencyMap.json5
+¦   ¦   ¦   oh-package.json5
+¦   ¦   ¦   
+¦   ¦   +---entry
+¦   ¦           oh-package.json5
+¦   ¦           
+¦   +---outputs
+¦   ¦   +---build-logs
+¦   ¦   ¦       build.log
+¦   ¦   ¦       
+¦   ¦   +---logs
+¦   ¦   ¦   +---details
+¦   ¦   ¦           details.json
+¦   ¦   ¦           
+¦   ¦   +---records
+¦   ¦   ¦       performance-recorder.json
+¦   ¦   ¦       
+¦   ¦   +---sync
+¦   ¦           fileCache.json
+¦   ¦           output.json
+¦   ¦           taskInfo.json
+¦   ¦           
+¦   +---report
+¦           report-202606251845005000.json
+¦           report-202606251847168680.json
+¦           report-202606251909040320.json
+¦           report-202606251915305550.json
+¦           report-202606251933279570.json
+¦           report-202606251951274030.json
+¦           report-202606251957138800.json
+¦           report-202606252003583420.json
+¦           report-202606252207286980.json
+¦           report-202606252207572530.json
+¦           
++---.idea
+¦   ¦   .gitignore
+¦   ¦   modules.xml
+¦   ¦   workspace.xml
+¦   ¦   
+¦   +---.deveco
+¦   ¦   ¦   project.cache.json
+¦   ¦   ¦   
+¦   ¦   +---cxx
+¦   ¦   ¦       .clang-format
+¦   ¦   ¦       
+¦   ¦   +---module
+¦   ¦           entry.cache.json
+¦   ¦           
+¦   +---modules
+¦           entry.iml
+¦           GlobalMuseumExplorer.iml
+¦           
++---AppScope
+¦   ¦   app.json5
+¦   ¦   
+¦   +---resources
+¦       +---base
+¦           +---element
+¦           ¦       string.json
+¦           ¦       
+¦           +---media
+¦                   background.png
+¦                   foreground.png
+¦                   layered_image.json
+¦                   
++---entry
+¦   ¦   .gitignore
+¦   ¦   build-profile.json5
+¦   ¦   hvigorfile.ts
+¦   ¦   obfuscation-rules.txt
+¦   ¦   oh-package.json5
+¦   ¦   
+¦   +---build
+¦   ¦   +---config
+¦   ¦   ¦       buildConfig.json
+¦   ¦   ¦       
+¦   ¦   +---default
+¦   ¦       +---cache
+¦   ¦       ¦   +---default
+¦   ¦       ¦       +---default@CompileArkTS
+¦   ¦       ¦           +---esmodule
+¦   ¦       ¦               ¦   .tsbuildinfo
+¦   ¦       ¦               ¦   .tsbuildinfo.linter
+¦   ¦       ¦               ¦   .ts_checker_cache
+¦   ¦       ¦               ¦   compileInfo.json
+¦   ¦       ¦               ¦   
+¦   ¦       ¦               +---debug
+¦   ¦       ¦                   ¦   compileContextInfo.json
+¦   ¦       ¦                   ¦   dep_info.json
+¦   ¦       ¦                   ¦   filesInfo.txt
+¦   ¦       ¦                   ¦   modules.cache
+¦   ¦       ¦                   ¦   npmEntries.protoBin
+¦   ¦       ¦                   ¦   npmEntries.txt
+¦   ¦       ¦                   ¦   sourceMaps.json
+¦   ¦       ¦                   ¦   
+¦   ¦       ¦                   +---compiler.cache
+¦   ¦       ¦                   ¦   +---modules
+¦   ¦       ¦                   ¦   ¦       AboutPage.ets-7014dff99adf990ee3e3b8b13d564e629b36b0c5a1c8f609402f647ce5869ddb.msgpack
+¦   ¦       ¦                   ¦   ¦       BottomNavigation.ets-eb1a77eb38a63cff5f3f2841f513fc4f7787b4b758b7cda20c62a96e5a27e366.msgpack
+¦   ¦       ¦                   ¦   ¦       CategoryCard.ets-3af7508394ab992f46af0b2a00d746df1ee5c72ce544126cbcb8d9021bbe8aa1.msgpack
+¦   ¦       ¦                   ¦   ¦       Colors.ets-7b12be694bb4f20faae5cc18867af0febf21779559b56ebbb99d4c285792b022.msgpack
+¦   ¦       ¦                   ¦   ¦       Constants.ets-3e718b1e8be595797a67311821823cf61ff28e44c9e9a9d1b8517e38332a5988.msgpack
+¦   ¦       ¦                   ¦   ¦       EntryAbility.ets-39d93678ef0cfd906d83889c2390a31e49b4cc47cb36987d1a01fe2dd353f7a3.msgpack
+¦   ¦       ¦                   ¦   ¦       EntryBackupAbility.ets-e4b692d1b7c963f650af68fce61c46a7c83777c585f72ef62d51643385425dd2.msgpack
+¦   ¦       ¦                   ¦   ¦       ExplorePage.ets-79729f8172b6bf3fa0e26f812b4a32479086ed24d876ad95f9fe52f287f24867.msgpack
+¦   ¦       ¦                   ¦   ¦       FavoritesPage.ets-3efcc87e6d2419bfc04d6bfb8fda82e8392b0f1bfbea916aeeb967d9ed7ee0f1.msgpack
+¦   ¦       ¦                   ¦   ¦       Header.ets-e8b8d58a52a76fafde59b38b031332fb0f72735dc456304f485c8e51f3aee604.msgpack
+¦   ¦       ¦                   ¦   ¦       HomePage.ets-8a4a52243ca3a7c33b271f33f5614a07df9263044f3fddfb13891aaf74d88ca2.msgpack
+¦   ¦       ¦                   ¦   ¦       Index.ets-a6426e26ffab9a4beb0ca861dbf7f6c60e0010f4de42c45610cb774dfd2fa5e6.msgpack
+¦   ¦       ¦                   ¦   ¦       LoginPage.ets-20beb352f1c2aee708edf37a9cd89dcb020e2c6647e7f0dc15f3dbbca829e97c.msgpack
+¦   ¦       ¦                   ¦   ¦       MuseumCard.ets-68396be6793f896138ace070f5e8a3f50652c983ea85840c4c22910f62626163.msgpack
+¦   ¦       ¦                   ¦   ¦       MuseumDetailPage.ets-c5302779bbb167a2ed6d88d2e068e58171ca4101cc1e9a8b574a965b26ed6178.msgpack
+¦   ¦       ¦                   ¦   ¦       MuseumListPage.ets-3adeaffa1f45fb7ae9a43e3d345665b5d31de19f6ea00698711ae3a751a91d6d.msgpack
+¦   ¦       ¦                   ¦   ¦       MuseumService.ets-deba0fbdbb8e61416fe249984cef4a21d37e4aca99394bbd0ec84c407e83117a.msgpack
+¦   ¦       ¦                   ¦   ¦       Navigator.ets-fd36bcda4e92a1655e7ad80a1ec01b39937c02d6587ca9da0b5fd7512ab938c9.msgpack
+¦   ¦       ¦                   ¦   ¦       ProfilePage.ets-391f141223cd960125ae212915e9d3ad48f42ce8094d97213130a43995b46356.msgpack
+¦   ¦       ¦                   ¦   ¦       ResourceTable.ts-934f2862cc877db49f1a8de70abdee415adfd5fd5d08ddeacc990a3b6e29eb77.msgpack
+¦   ¦       ¦                   ¦   ¦       SearchBar.ets-74ba53cefed2770d02f193ab0d0dea3979b27fcf2659538a666727f677dfc745.msgpack
+¦   ¦       ¦                   ¦   ¦       SearchPage.ets-6e0d0bf7b6fc3a077937322ebc515a4246d28a3803c04e6d57910b0eb05fe644.msgpack
+¦   ¦       ¦                   ¦   ¦       SettingsPage.ets-c0416fe4ec7a03b079355b7a4e4f81409319734cd0c9e56f541423c863cd6cbd.msgpack
+¦   ¦       ¦                   ¦   ¦       SplashPage.ets-497891b231fdcf7e43d1228a03ffe73220ac43c79ddb620cc4f7c8d37469201c.msgpack
+¦   ¦       ¦                   ¦   ¦       
+¦   ¦       ¦                   ¦   +---other
+¦   ¦       ¦                   ¦   ¦       pkgName2SourceRoots.msgpack
+¦   ¦       ¦                   ¦   ¦       
+¦   ¦       ¦                   ¦   +---plugins
+¦   ¦       ¦                   ¦           plugins.msgpack
+¦   ¦       ¦                   ¦           
+¦   ¦       ¦                   +---entry
+¦   ¦       ¦                   ¦   +---build
+¦   ¦       ¦                   ¦   ¦   +---default
+¦   ¦       ¦                   ¦   ¦       +---generated
+¦   ¦       ¦                   ¦   ¦           +---r
+¦   ¦       ¦                   ¦   ¦               +---default
+¦   ¦       ¦                   ¦   ¦                       ResourceTable.js
+¦   ¦       ¦                   ¦   ¦                       ResourceTable.protoBin
+¦   ¦       ¦                   ¦   ¦                       
+¦   ¦       ¦                   ¦   +---src
+¦   ¦       ¦                   ¦       +---main
+¦   ¦       ¦                   ¦           +---ets
+¦   ¦       ¦                   ¦               +---common
+¦   ¦       ¦                   ¦               ¦       Colors.protoBin
+¦   ¦       ¦                   ¦               ¦       Colors.ts
+¦   ¦       ¦                   ¦               ¦       Constants.protoBin
+¦   ¦       ¦                   ¦               ¦       Constants.ts
+¦   ¦       ¦                   ¦               ¦       
+¦   ¦       ¦                   ¦               +---components
+¦   ¦       ¦                   ¦               ¦       BottomNavigation.protoBin
+¦   ¦       ¦                   ¦               ¦       BottomNavigation.ts
+¦   ¦       ¦                   ¦               ¦       CategoryCard.protoBin
+¦   ¦       ¦                   ¦               ¦       CategoryCard.ts
+¦   ¦       ¦                   ¦               ¦       Header.protoBin
+¦   ¦       ¦                   ¦               ¦       Header.ts
+¦   ¦       ¦                   ¦               ¦       MuseumCard.protoBin
+¦   ¦       ¦                   ¦               ¦       MuseumCard.ts
+¦   ¦       ¦                   ¦               ¦       SearchBar.protoBin
+¦   ¦       ¦                   ¦               ¦       SearchBar.ts
+¦   ¦       ¦                   ¦               ¦       
+¦   ¦       ¦                   ¦               +---entryability
+¦   ¦       ¦                   ¦               ¦       EntryAbility.protoBin
+¦   ¦       ¦                   ¦               ¦       EntryAbility.ts
+¦   ¦       ¦                   ¦               ¦       
+¦   ¦       ¦                   ¦               +---entrybackupability
+¦   ¦       ¦                   ¦               ¦       EntryBackupAbility.protoBin
+¦   ¦       ¦                   ¦               ¦       EntryBackupAbility.ts
+¦   ¦       ¦                   ¦               ¦       
+¦   ¦       ¦                   ¦               +---pages
+¦   ¦       ¦                   ¦               ¦       AboutPage.protoBin
+¦   ¦       ¦                   ¦               ¦       AboutPage.ts
+¦   ¦       ¦                   ¦               ¦       ExplorePage.protoBin
+¦   ¦       ¦                   ¦               ¦       ExplorePage.ts
+¦   ¦       ¦                   ¦               ¦       FavoritesPage.protoBin
+¦   ¦       ¦                   ¦               ¦       FavoritesPage.ts
+¦   ¦       ¦                   ¦               ¦       HomePage.protoBin
+¦   ¦       ¦                   ¦               ¦       HomePage.ts
+¦   ¦       ¦                   ¦               ¦       Index.protoBin
+¦   ¦       ¦                   ¦               ¦       Index.ts
+¦   ¦       ¦                   ¦               ¦       LoginPage.protoBin
+¦   ¦       ¦                   ¦               ¦       LoginPage.ts
+¦   ¦       ¦                   ¦               ¦       MuseumDetailPage.protoBin
+¦   ¦       ¦                   ¦               ¦       MuseumDetailPage.ts
+¦   ¦       ¦                   ¦               ¦       MuseumListPage.protoBin
+¦   ¦       ¦                   ¦               ¦       MuseumListPage.ts
+¦   ¦       ¦                   ¦               ¦       ProfilePage.protoBin
+¦   ¦       ¦                   ¦               ¦       ProfilePage.ts
+¦   ¦       ¦                   ¦               ¦       SearchPage.protoBin
+¦   ¦       ¦                   ¦               ¦       SearchPage.ts
+¦   ¦       ¦                   ¦               ¦       SettingsPage.protoBin
+¦   ¦       ¦                   ¦               ¦       SettingsPage.ts
+¦   ¦       ¦                   ¦               ¦       SplashPage.protoBin
+¦   ¦       ¦                   ¦               ¦       SplashPage.ts
+¦   ¦       ¦                   ¦               ¦       
+¦   ¦       ¦                   ¦               +---services
+¦   ¦       ¦                   ¦               ¦       MuseumService.protoBin
+¦   ¦       ¦                   ¦               ¦       MuseumService.ts
+¦   ¦       ¦                   ¦               ¦       
+¦   ¦       ¦                   ¦               +---utils
+¦   ¦       ¦                   ¦                       Navigator.protoBin
+¦   ¦       ¦                   ¦                       Navigator.ts
+¦   ¦       ¦                   ¦                       
+¦   ¦       ¦                   +---temporary
+¦   ¦       ¦                       +---ets
+¦   ¦       +---generated
+¦   ¦       ¦   +---profile
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           BuildProfile.ets
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---r
+¦   ¦       ¦       +---default
+¦   ¦       ¦               ResourceTable.h
+¦   ¦       ¦               ResourceTable.ts
+¦   ¦       ¦               
+¦   ¦       +---intermediates
+¦   ¦       ¦   +---cmake
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦       +---obj
+¦   ¦       ¦   +---hap_metadata
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           output_metadata.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---libs
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   +---loader
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           loader.json
+¦   ¦       ¦   ¦           pkgContextInfo.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---loader_out
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦       +---ets
+¦   ¦       ¦   ¦               modules.abc
+¦   ¦       ¦   ¦               sourceMaps.map
+¦   ¦       ¦   ¦               
+¦   ¦       ¦   +---merge_profile
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           module.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---package
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           module.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---patch
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           base_native_libs.json
+¦   ¦       ¦   ¦           binxo_native_libs.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---process_profile
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           module.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---res
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦       ¦   ark_module.json
+¦   ¦       ¦   ¦       ¦   module.json
+¦   ¦       ¦   ¦       ¦   opt-compression.json
+¦   ¦       ¦   ¦       ¦   resConfig.json
+¦   ¦       ¦   ¦       ¦   resources.index
+¦   ¦       ¦   ¦       ¦   ResourceTable.txt
+¦   ¦       ¦   ¦       ¦   
+¦   ¦       ¦   ¦       +---.caches
+¦   ¦       ¦   ¦       ¦   +---base
+¦   ¦       ¦   ¦       ¦       +---media
+¦   ¦       ¦   ¦       ¦               background.png
+¦   ¦       ¦   ¦       ¦               foreground.png
+¦   ¦       ¦   ¦       ¦               
+¦   ¦       ¦   ¦       +---ids_map
+¦   ¦       ¦   ¦       ¦       id_defined.json
+¦   ¦       ¦   ¦       ¦       
+¦   ¦       ¦   ¦       +---resources
+¦   ¦       ¦   ¦           +---base
+¦   ¦       ¦   ¦           ¦   +---media
+¦   ¦       ¦   ¦           ¦   ¦       background.png
+¦   ¦       ¦   ¦           ¦   ¦       celadon.png
+¦   ¦       ¦   ¦           ¦   ¦       dragon.png
+¦   ¦       ¦   ¦           ¦   ¦       famille.png
+¦   ¦       ¦   ¦           ¦   ¦       foreground.png
+¦   ¦       ¦   ¦           ¦   ¦       imperial.png
+¦   ¦       ¦   ¦           ¦   ¦       layered_image.json
+¦   ¦       ¦   ¦           ¦   ¦       lotus.png
+¦   ¦       ¦   ¦           ¦   ¦       monochrome.png
+¦   ¦       ¦   ¦           ¦   ¦       phoenix.png
+¦   ¦       ¦   ¦           ¦   ¦       ruware.png
+¦   ¦       ¦   ¦           ¦   ¦       startIcon.png
+¦   ¦       ¦   ¦           ¦   ¦       underglaze.png
+¦   ¦       ¦   ¦           ¦   ¦       white_plate.png
+¦   ¦       ¦   ¦           ¦   ¦       
+¦   ¦       ¦   ¦           ¦   +---profile
+¦   ¦       ¦   ¦           ¦           backup_config.json
+¦   ¦       ¦   ¦           ¦           main_pages.json
+¦   ¦       ¦   ¦           ¦           
+¦   ¦       ¦   ¦           +---rawfile
+¦   ¦       ¦   ¦                   museums.json
+¦   ¦       ¦   ¦                   speech.mp3
+¦   ¦       ¦   ¦                   
+¦   ¦       ¦   +---router_map
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           loader-router-map.json
+¦   ¦       ¦   ¦           temp-router-map.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---share_config
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           temp-share-config.json
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---source_map
+¦   ¦       ¦   ¦   +---default
+¦   ¦       ¦   ¦           sourceMaps.map
+¦   ¦       ¦   ¦           
+¦   ¦       ¦   +---stripped_native_libs
+¦   ¦       ¦       +---default
+¦   ¦       +---outputs
+¦   ¦           +---default
+¦   ¦               ¦   entry-default-unsigned.hap
+¦   ¦               ¦   pack.info
+¦   ¦               ¦   
+¦   ¦               +---mapping
+¦   ¦                       sourceMaps.map
+¦   ¦                       
+¦   +---src
+¦       +---main
+¦       ¦   ¦   module.json5
+¦       ¦   ¦   
+¦       ¦   +---ets
+¦       ¦   ¦   +---common
+¦       ¦   ¦   ¦       Colors.ets
+¦       ¦   ¦   ¦       Constants.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---components
+¦       ¦   ¦   ¦       BottomNavigation.ets
+¦       ¦   ¦   ¦       CategoryCard.ets
+¦       ¦   ¦   ¦       Header.ets
+¦       ¦   ¦   ¦       MuseumCard.ets
+¦       ¦   ¦   ¦       SearchBar.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---entryability
+¦       ¦   ¦   ¦       EntryAbility.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---entrybackupability
+¦       ¦   ¦   ¦       EntryBackupAbility.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---models
+¦       ¦   ¦   ¦       Artifact.ets
+¦       ¦   ¦   ¦       Museum.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---pages
+¦       ¦   ¦   ¦       AboutPage.ets
+¦       ¦   ¦   ¦       ExplorePage.ets
+¦       ¦   ¦   ¦       FavoritesPage.ets
+¦       ¦   ¦   ¦       HomePage.ets
+¦       ¦   ¦   ¦       Index.ets
+¦       ¦   ¦   ¦       LoginPage.ets
+¦       ¦   ¦   ¦       MuseumDetailPage.ets
+¦       ¦   ¦   ¦       MuseumListPage.ets
+¦       ¦   ¦   ¦       ProfilePage.ets
+¦       ¦   ¦   ¦       SearchPage.ets
+¦       ¦   ¦   ¦       SettingsPage.ets
+¦       ¦   ¦   ¦       SplashPage.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---services
+¦       ¦   ¦   ¦       MuseumService.ets
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---utils
+¦       ¦   ¦           Navigator.ets
+¦       ¦   ¦           
+¦       ¦   +---resources
+¦       ¦       +---base
+¦       ¦       ¦   +---element
+¦       ¦       ¦   ¦       color.json
+¦       ¦       ¦   ¦       float.json
+¦       ¦       ¦   ¦       string.json
+¦       ¦       ¦   ¦       
+¦       ¦       ¦   +---media
+¦       ¦       ¦   ¦       background.png
+¦       ¦       ¦   ¦       celadon.png
+¦       ¦       ¦   ¦       dragon.png
+¦       ¦       ¦   ¦       famille.png
+¦       ¦       ¦   ¦       foreground.png
+¦       ¦       ¦   ¦       imperial.png
+¦       ¦       ¦   ¦       layered_image.json
+¦       ¦       ¦   ¦       lotus.png
+¦       ¦       ¦   ¦       monochrome.png
+¦       ¦       ¦   ¦       phoenix.png
+¦       ¦       ¦   ¦       ruware.png
+¦       ¦       ¦   ¦       startIcon.png
+¦       ¦       ¦   ¦       underglaze.png
+¦       ¦       ¦   ¦       white_plate.png
+¦       ¦       ¦   ¦       
+¦       ¦       ¦   +---profile
+¦       ¦       ¦           backup_config.json
+¦       ¦       ¦           main_pages.json
+¦       ¦       ¦           
+¦       ¦       +---dark
+¦       ¦       ¦   +---element
+¦       ¦       ¦           color.json
+¦       ¦       ¦           
+¦       ¦       +---rawfile
+¦       ¦               museums.json
+¦       ¦               speech.mp3
+¦       ¦               
+¦       +---mock
+¦       ¦       mock-config.json5
+¦       ¦       
+¦       +---ohosTest
+¦       ¦   ¦   module.json5
+¦       ¦   ¦   
+¦       ¦   +---ets
+¦       ¦       +---test
+¦       ¦               Ability.test.ets
+¦       ¦               List.test.ets
+¦       ¦               
+¦       +---test
+¦               List.test.ets
+¦               LocalUnit.test.ets
+¦               
++---hvigor
+¦       hvigor-config.json5
+¦       
++---oh_modules
+    +---.ohpm
+    ¦   ¦   lock.json5
+    ¦   ¦   
+    ¦   +---@ohos+hamock@1.0.0
+    ¦   ¦   +---oh_modules
+    ¦   ¦       +---@ohos
+    ¦   ¦           +---hamock
+    ¦   ¦               ¦   build-profile.json5
+    ¦   ¦               ¦   CHANGELOG.md
+    ¦   ¦               ¦   hvigorfile.js
+    ¦   ¦               ¦   hvigorfile.ts
+    ¦   ¦               ¦   index.d.ts
+    ¦   ¦               ¦   index.ets
+    ¦   ¦               ¦   index.js
+    ¦   ¦               ¦   index.ts
+    ¦   ¦               ¦   LICENSE
+    ¦   ¦               ¦   oh-package.json5
+    ¦   ¦               ¦   README.md
+    ¦   ¦               ¦   
+    ¦   ¦               +---libs
+    ¦   ¦               +---src
+    ¦   ¦                   +---main
+    ¦   ¦                   ¦   ¦   module.json
+    ¦   ¦                   ¦   ¦   
+    ¦   ¦                   ¦   +---mock
+    ¦   ¦                   ¦           ArgumentMatchers.js
+    ¦   ¦                   ¦           ArgumentMatchers.ts
+    ¦   ¦                   ¦           ExtendInterface.js
+    ¦   ¦                   ¦           ExtendInterface.ts
+    ¦   ¦                   ¦           MockKit.js
+    ¦   ¦                   ¦           MockKit.ts
+    ¦   ¦                   ¦           VerificationMode.js
+    ¦   ¦                   ¦           VerificationMode.ts
+    ¦   ¦                   ¦           
+    ¦   ¦                   +---res
+    ¦   ¦                       +---schemas
+    ¦   ¦                               mock-config-json5-schema.json
+    ¦   ¦                               
+    ¦   +---@ohos+hypium@1.0.25
+    ¦   ¦   +---oh_modules
+    ¦   ¦       +---@ohos
+    ¦   ¦           +---hypium
+    ¦   ¦               ¦   build-profile.json5
+    ¦   ¦               ¦   BuildProfile.ets
+    ¦   ¦               ¦   CHANGELOG.md
+    ¦   ¦               ¦   consumer-rules.txt
+    ¦   ¦               ¦   hvigorfile.ts
+    ¦   ¦               ¦   index.d.ts
+    ¦   ¦               ¦   index.ets
+    ¦   ¦               ¦   index.js
+    ¦   ¦               ¦   index.ts
+    ¦   ¦               ¦   LICENSE
+    ¦   ¦               ¦   obfuscation-rules.txt
+    ¦   ¦               ¦   oh-package.json5
+    ¦   ¦               ¦   README.md
+    ¦   ¦               ¦   
+    ¦   ¦               +---example
+    ¦   ¦               +---libs
+    ¦   ¦               +---src
+    ¦   ¦                   +---main
+    ¦   ¦                       ¦   Constant.js
+    ¦   ¦                       ¦   core.js
+    ¦   ¦                       ¦   event.js
+    ¦   ¦                       ¦   interface.js
+    ¦   ¦                       ¦   module.json
+    ¦   ¦                       ¦   service.js
+    ¦   ¦                       ¦   
+    ¦   ¦                       +---module
+    ¦   ¦                       ¦   +---assert
+    ¦   ¦                       ¦   ¦   ¦   assertClose.js
+    ¦   ¦                       ¦   ¦   ¦   assertContain.js
+    ¦   ¦                       ¦   ¦   ¦   assertFail.js
+    ¦   ¦                       ¦   ¦   ¦   assertFalse.js
+    ¦   ¦                       ¦   ¦   ¦   assertInstanceOf.js
+    ¦   ¦                       ¦   ¦   ¦   assertLarger.js
+    ¦   ¦                       ¦   ¦   ¦   assertLargerOrEqual.js
+    ¦   ¦                       ¦   ¦   ¦   assertLess.js
+    ¦   ¦                       ¦   ¦   ¦   assertLessOrEqual.js
+    ¦   ¦                       ¦   ¦   ¦   assertNaN.js
+    ¦   ¦                       ¦   ¦   ¦   assertNegUnlimited.js
+    ¦   ¦                       ¦   ¦   ¦   assertNull.js
+    ¦   ¦                       ¦   ¦   ¦   assertPosUnlimited.js
+    ¦   ¦                       ¦   ¦   ¦   assertPromiseIsPending.js
+    ¦   ¦                       ¦   ¦   ¦   assertPromiseIsRejected.js
+    ¦   ¦                       ¦   ¦   ¦   assertPromiseIsRejectedWith.js
+    ¦   ¦                       ¦   ¦   ¦   assertPromiseIsRejectedWithError.js
+    ¦   ¦                       ¦   ¦   ¦   assertPromiseIsResolved.js
+    ¦   ¦                       ¦   ¦   ¦   assertPromiseIsResolvedWith.js
+    ¦   ¦                       ¦   ¦   ¦   assertThrowError.js
+    ¦   ¦                       ¦   ¦   ¦   assertUndefined.js
+    ¦   ¦                       ¦   ¦   ¦   ExpectExtend.js
+    ¦   ¦                       ¦   ¦   ¦   isPromiseLike.js
+    ¦   ¦                       ¦   ¦   ¦   
+    ¦   ¦                       ¦   ¦   +---deepEquals
+    ¦   ¦                       ¦   ¦           assertDeepEquals.js
+    ¦   ¦                       ¦   ¦           DeepTypeUtils.js
+    ¦   ¦                       ¦   ¦           
+    ¦   ¦                       ¦   +---config
+    ¦   ¦                       ¦   ¦       configService.js
+    ¦   ¦                       ¦   ¦       DataDriver.js
+    ¦   ¦                       ¦   ¦       Filter.js
+    ¦   ¦                       ¦   ¦       
+    ¦   ¦                       ¦   +---coverage
+    ¦   ¦                       ¦   ¦       coverageCollect.js
+    ¦   ¦                       ¦   ¦       
+    ¦   ¦                       ¦   +---kit
+    ¦   ¦                       ¦   ¦       SysTestKit.js
+    ¦   ¦                       ¦   ¦       
+    ¦   ¦                       ¦   +---mock
+    ¦   ¦                       ¦   ¦       ArgumentMatchers.js
+    ¦   ¦                       ¦   ¦       ExtendInterface.js
+    ¦   ¦                       ¦   ¦       MockKit.js
+    ¦   ¦                       ¦   ¦       VerificationMode.js
+    ¦   ¦                       ¦   ¦       
+    ¦   ¦                       ¦   +---report
+    ¦   ¦                       ¦           LogExpectError.js
+    ¦   ¦                       ¦           OhReport.js
+    ¦   ¦                       ¦           ReportExtend.js
+    ¦   ¦                       ¦           
+    ¦   ¦                       +---testrunner
+    ¦   ¦                               OpenHarmonyTestRunner.ts
+    ¦   ¦                               
+    ¦   +---oh_modules
+    ¦       +---@ohos
+    ¦           +---hamock
+    ¦           ¦   ¦   build-profile.json5
+    ¦           ¦   ¦   CHANGELOG.md
+    ¦           ¦   ¦   hvigorfile.js
+    ¦           ¦   ¦   hvigorfile.ts
+    ¦           ¦   ¦   index.d.ts
+    ¦           ¦   ¦   index.ets
+    ¦           ¦   ¦   index.js
+    ¦           ¦   ¦   index.ts
+    ¦           ¦   ¦   LICENSE
+    ¦           ¦   ¦   oh-package.json5
+    ¦           ¦   ¦   README.md
+    ¦           ¦   ¦   
+    ¦           ¦   +---libs
+    ¦           ¦   +---src
+    ¦           ¦       +---main
+    ¦           ¦       ¦   ¦   module.json
+    ¦           ¦       ¦   ¦   
+    ¦           ¦       ¦   +---mock
+    ¦           ¦       ¦           ArgumentMatchers.js
+    ¦           ¦       ¦           ArgumentMatchers.ts
+    ¦           ¦       ¦           ExtendInterface.js
+    ¦           ¦       ¦           ExtendInterface.ts
+    ¦           ¦       ¦           MockKit.js
+    ¦           ¦       ¦           MockKit.ts
+    ¦           ¦       ¦           VerificationMode.js
+    ¦           ¦       ¦           VerificationMode.ts
+    ¦           ¦       ¦           
+    ¦           ¦       +---res
+    ¦           ¦           +---schemas
+    ¦           ¦                   mock-config-json5-schema.json
+    ¦           ¦                   
+    ¦           +---hypium
+    ¦               ¦   build-profile.json5
+    ¦               ¦   BuildProfile.ets
+    ¦               ¦   CHANGELOG.md
+    ¦               ¦   consumer-rules.txt
+    ¦               ¦   hvigorfile.ts
+    ¦               ¦   index.d.ts
+    ¦               ¦   index.ets
+    ¦               ¦   index.js
+    ¦               ¦   index.ts
+    ¦               ¦   LICENSE
+    ¦               ¦   obfuscation-rules.txt
+    ¦               ¦   oh-package.json5
+    ¦               ¦   README.md
+    ¦               ¦   
+    ¦               +---example
+    ¦               +---libs
+    ¦               +---src
+    ¦                   +---main
+    ¦                       ¦   Constant.js
+    ¦                       ¦   core.js
+    ¦                       ¦   event.js
+    ¦                       ¦   interface.js
+    ¦                       ¦   module.json
+    ¦                       ¦   service.js
+    ¦                       ¦   
+    ¦                       +---module
+    ¦                       ¦   +---assert
+    ¦                       ¦   ¦   ¦   assertClose.js
+    ¦                       ¦   ¦   ¦   assertContain.js
+    ¦                       ¦   ¦   ¦   assertFail.js
+    ¦                       ¦   ¦   ¦   assertFalse.js
+    ¦                       ¦   ¦   ¦   assertInstanceOf.js
+    ¦                       ¦   ¦   ¦   assertLarger.js
+    ¦                       ¦   ¦   ¦   assertLargerOrEqual.js
+    ¦                       ¦   ¦   ¦   assertLess.js
+    ¦                       ¦   ¦   ¦   assertLessOrEqual.js
+    ¦                       ¦   ¦   ¦   assertNaN.js
+    ¦                       ¦   ¦   ¦   assertNegUnlimited.js
+    ¦                       ¦   ¦   ¦   assertNull.js
+    ¦                       ¦   ¦   ¦   assertPosUnlimited.js
+    ¦                       ¦   ¦   ¦   assertPromiseIsPending.js
+    ¦                       ¦   ¦   ¦   assertPromiseIsRejected.js
+    ¦                       ¦   ¦   ¦   assertPromiseIsRejectedWith.js
+    ¦                       ¦   ¦   ¦   assertPromiseIsRejectedWithError.js
+    ¦                       ¦   ¦   ¦   assertPromiseIsResolved.js
+    ¦                       ¦   ¦   ¦   assertPromiseIsResolvedWith.js
+    ¦                       ¦   ¦   ¦   assertThrowError.js
+    ¦                       ¦   ¦   ¦   assertUndefined.js
+    ¦                       ¦   ¦   ¦   ExpectExtend.js
+    ¦                       ¦   ¦   ¦   isPromiseLike.js
+    ¦                       ¦   ¦   ¦   
+    ¦                       ¦   ¦   +---deepEquals
+    ¦                       ¦   ¦           assertDeepEquals.js
+    ¦                       ¦   ¦           DeepTypeUtils.js
+    ¦                       ¦   ¦           
+    ¦                       ¦   +---config
+    ¦                       ¦   ¦       configService.js
+    ¦                       ¦   ¦       DataDriver.js
+    ¦                       ¦   ¦       Filter.js
+    ¦                       ¦   ¦       
+    ¦                       ¦   +---coverage
+    ¦                       ¦   ¦       coverageCollect.js
+    ¦                       ¦   ¦       
+    ¦                       ¦   +---kit
+    ¦                       ¦   ¦       SysTestKit.js
+    ¦                       ¦   ¦       
+    ¦                       ¦   +---mock
+    ¦                       ¦   ¦       ArgumentMatchers.js
+    ¦                       ¦   ¦       ExtendInterface.js
+    ¦                       ¦   ¦       MockKit.js
+    ¦                       ¦   ¦       VerificationMode.js
+    ¦                       ¦   ¦       
+    ¦                       ¦   +---report
+    ¦                       ¦           LogExpectError.js
+    ¦                       ¦           OhReport.js
+    ¦                       ¦           ReportExtend.js
+    ¦                       ¦           
+    ¦                       +---testrunner
+    ¦                               OpenHarmonyTestRunner.ts
+    ¦                               
+    +---@ohos
+        +---hamock
+        ¦   ¦   build-profile.json5
+        ¦   ¦   CHANGELOG.md
+        ¦   ¦   hvigorfile.js
+        ¦   ¦   hvigorfile.ts
+        ¦   ¦   index.d.ts
+        ¦   ¦   index.ets
+        ¦   ¦   index.js
+        ¦   ¦   index.ts
+        ¦   ¦   LICENSE
+        ¦   ¦   oh-package.json5
+        ¦   ¦   README.md
+        ¦   ¦   
+        ¦   +---libs
+        ¦   +---src
+        ¦       +---main
+        ¦       ¦   ¦   module.json
+        ¦       ¦   ¦   
+        ¦       ¦   +---mock
+        ¦       ¦           ArgumentMatchers.js
+        ¦       ¦           ArgumentMatchers.ts
+        ¦       ¦           ExtendInterface.js
+        ¦       ¦           ExtendInterface.ts
+        ¦       ¦           MockKit.js
+        ¦       ¦           MockKit.ts
+        ¦       ¦           VerificationMode.js
+        ¦       ¦           VerificationMode.ts
+        ¦       ¦           
+        ¦       +---res
+        ¦           +---schemas
+        ¦                   mock-config-json5-schema.json
+        ¦                   
+        +---hypium
+            ¦   build-profile.json5
+            ¦   BuildProfile.ets
+            ¦   CHANGELOG.md
+            ¦   consumer-rules.txt
+            ¦   hvigorfile.ts
+            ¦   index.d.ts
+            ¦   index.ets
+            ¦   index.js
+            ¦   index.ts
+            ¦   LICENSE
+            ¦   obfuscation-rules.txt
+            ¦   oh-package.json5
+            ¦   README.md
+            ¦   
+            +---example
+            +---libs
+            +---src
+                +---main
+                    ¦   Constant.js
+                    ¦   core.js
+                    ¦   event.js
+                    ¦   interface.js
+                    ¦   module.json
+                    ¦   service.js
+                    ¦   
+                    +---module
+                    ¦   +---assert
+                    ¦   ¦   ¦   assertClose.js
+                    ¦   ¦   ¦   assertContain.js
+                    ¦   ¦   ¦   assertFail.js
+                    ¦   ¦   ¦   assertFalse.js
+                    ¦   ¦   ¦   assertInstanceOf.js
+                    ¦   ¦   ¦   assertLarger.js
+                    ¦   ¦   ¦   assertLargerOrEqual.js
+                    ¦   ¦   ¦   assertLess.js
+                    ¦   ¦   ¦   assertLessOrEqual.js
+                    ¦   ¦   ¦   assertNaN.js
+                    ¦   ¦   ¦   assertNegUnlimited.js
+                    ¦   ¦   ¦   assertNull.js
+                    ¦   ¦   ¦   assertPosUnlimited.js
+                    ¦   ¦   ¦   assertPromiseIsPending.js
+                    ¦   ¦   ¦   assertPromiseIsRejected.js
+                    ¦   ¦   ¦   assertPromiseIsRejectedWith.js
+                    ¦   ¦   ¦   assertPromiseIsRejectedWithError.js
+                    ¦   ¦   ¦   assertPromiseIsResolved.js
+                    ¦   ¦   ¦   assertPromiseIsResolvedWith.js
+                    ¦   ¦   ¦   assertThrowError.js
+                    ¦   ¦   ¦   assertUndefined.js
+                    ¦   ¦   ¦   ExpectExtend.js
+                    ¦   ¦   ¦   isPromiseLike.js
+                    ¦   ¦   ¦   
+                    ¦   ¦   +---deepEquals
+                    ¦   ¦           assertDeepEquals.js
+                    ¦   ¦           DeepTypeUtils.js
+                    ¦   ¦           
+                    ¦   +---config
+                    ¦   ¦       configService.js
+                    ¦   ¦       DataDriver.js
+                    ¦   ¦       Filter.js
+                    ¦   ¦       
+                    ¦   +---coverage
+                    ¦   ¦       coverageCollect.js
+                    ¦   ¦       
+                    ¦   +---kit
+                    ¦   ¦       SysTestKit.js
+                    ¦   ¦       
+                    ¦   +---mock
+                    ¦   ¦       ArgumentMatchers.js
+                    ¦   ¦       ExtendInterface.js
+                    ¦   ¦       MockKit.js
+                    ¦   ¦       VerificationMode.js
+                    ¦   ¦       
+                    ¦   +---report
+                    ¦           LogExpectError.js
+                    ¦           OhReport.js
+                    ¦           ReportExtend.js
+                    ¦           
+                    +---testrunner
+                            OpenHarmonyTestRunner.ts
+                            

@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Global Museum Explorer - Chinese Porcelain Collection"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Explore Chinese porcelain relics"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Museum Explorer"
+    },
+    {
+      "name": "tab_home",
+      "value": "Home"
+    },
+    {
+      "name": "tab_relics",
+      "value": "Relics"
+    },
+    {
+      "name": "tab_search",
+      "value": "Search"
+    },
+    {
+      "name": "tab_favorites",
+      "value": "Saved"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+export class AppColors {
+  static readonly Primary: string = '#1B4F8A'
+  static readonly PrimaryLight: string = '#3478C6'
+  static readonly Celadon: string = '#7EB8A4'
+  static readonly Background: string = '#F4F0E8'
+  static readonly Card: string = '#FFFFFF'
+  static readonly Text: string = '#1A1F36'
+  static readonly Secondary: string = '#5A6480'
+  static readonly Muted: string = '#8A94A6'
+  static readonly Border: string = '#E8E4DC'
+  static readonly Accent: string = '#C5A572'
+  static readonly SplashDark: string = '#0D1B4E'
+  static readonly SplashMid: string = '#1A3A8F'
+  static readonly Error: string = '#E53935'
+  static readonly Favorite: string = '#E91E63'
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Blue and White Dragon Vase",
+    "dynasty": "Ming Dynasty",
+    "type": "Porcelain",
+    "popularity": 98,
+    "description": "An exquisite blue and white porcelain vase decorated with five-clawed imperial dragons chasing flaming pearls. Crafted during the Xuande period, it represents the golden age of Chinese porcelain using Sumaliqing cobalt from Persia.",
+    "image": "dragon",
+    "museum": "Metropolitan Museum of Art",
+    "period": "Xuande Period, 1426–1435",
+    "category": "blue-white"
+  },
+  {
+    "id": 2,
+    "name": "Celadon Bowl",
+    "dynasty": "Song Dynasty",
+    "type": "Porcelain",
+    "popularity": 95,
+    "description": "A famous Longquan celadon bowl from the Song period, prized for its jade-like glaze. The subtle green tone reflects centuries of refinement in southern Chinese kiln technology.",
+    "image": "celadon",
+    "museum": "British Museum",
+    "period": "Southern Song, 1127–1279",
+    "category": "celadon"
+  },
+  {
+    "id": 3,
+    "name": "White Porcelain Plate",
+    "dynasty": "Tang Dynasty",
+    "type": "Porcelain",
+    "popularity": 92,
+    "description": "Elegant white porcelain with delicate craftsmanship from the Xing kilns. Tang white ware set the foundation for China's millennium of porcelain excellence.",
+    "image": "white_plate",
+    "museum": "Musée Guimet",
+    "period": "Tang Dynasty, 618–907",
+    "category": "monochrome"
+  },
+  {
+    "id": 4,
+    "name": "Phoenix Imperial Vase",
+    "dynasty": "Qing Dynasty",
+    "type": "Porcelain",
+    "popularity": 90,
+    "description": "Large imperial porcelain vase decorated with phoenixes and peonies, symbols of prosperity and imperial authority. Produced at the Jingdezhen imperial kilns for the Qianlong Emperor.",
+    "image": "phoenix",
+    "museum": "Victoria and Albert Museum",
+    "period": "Qianlong Period, 1736–1795",
+    "category": "imperial"
+  },
+  {
+    "id": 5,
+    "name": "Lotus Storage Jar",
+    "dynasty": "Ming Dynasty",
+    "type": "Porcelain",
+    "popularity": 88,
+    "description": "Porcelain storage jar with lotus petal patterns encircling the body. Lotus motifs symbolize purity and enlightenment in Buddhist and Daoist traditions.",
+    "image": "lotus",
+    "museum": "Freer Gallery of Art",
+    "period": "Ming Dynasty, 15th Century",
+    "category": "blue-white"
+  },
+  {
+    "id": 6,
+    "name": "Ru Ware Brush Washer",
+    "dynasty": "Song Dynasty",
+    "type": "Porcelain",
+    "popularity": 99,
+    "description": "Among the rarest ceramics in the world — fewer than 90 Ru ware pieces survive globally. Its sky-blue glaze is considered the pinnacle of Song ceramic artistry.",
+    "image": "ruware",
+    "museum": "British Museum",
+    "period": "Northern Song, 1086–1106",
+    "category": "celadon"
+  },
+  {
+    "id": 7,
+    "name": "Famille Rose Bowl",
+    "dynasty": "Qing Dynasty",
+    "type": "Porcelain",
+    "popularity": 87,
+    "description": "A vibrant famille rose bowl featuring overglaze enamels in pink, green, and yellow. This decorative technique flourished during the Yongzheng and Qianlong reigns.",
+    "image": "famille",
+    "museum": "Metropolitan Museum of Art",
+    "period": "Yongzheng Period, 1723–1735",
+    "category": "famille"
+  },
+  {
+    "id": 8,
+    "name": "Monochrome Red Vase",
+    "dynasty": "Qing Dynasty",
+    "type": "Porcelain",
+    "popularity": 85,
+    "description": "A striking copper-red glazed vase demonstrating mastery of high-temperature monochrome glazes. The sang de boeuf glaze was notoriously difficult to achieve consistently.",
+    "image": "monochrome",
+    "museum": "Victoria and Albert Museum",
+    "period": "Kangxi Period, 1662–1722",
+    "category": "monochrome"
+  },
+  {
+    "id": 9,
+    "name": "Imperial Yellow Dish",
+    "dynasty": "Ming Dynasty",
+    "type": "Porcelain",
+    "popularity": 91,
+    "description": "Imperial yellow glazed dish reserved exclusively for the Emperor. Yellow symbolized earth and imperial authority — only the sovereign could use this color on porcelain.",
+    "image": "imperial",
+    "museum": "British Museum",
+    "period": "Jiajing Period, 1522–1566",
+    "category": "imperial"
+  },
+  {
+    "id": 10,
+    "name": "Underglaze Red Meiping",
+    "dynasty": "Ming Dynasty",
+    "type": "Porcelain",
+    "popularity": 89,
+    "description": "A meiping vase painted with underglaze copper red depicting scrolling floral motifs. Underglaze red was among the most challenging decorative techniques in Ming porcelain.",
+    "image": "underglaze",
+    "museum": "Musée Guimet",
+    "period": "Hongwu Period, 1368–1398",
+    "category": "blue-white"
+  }
+]
